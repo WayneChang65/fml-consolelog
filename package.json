@@ -1,6 +1,6 @@
 {
   "name": "@waynechang65/fml-consolelog",
-  "version": "1.2.5",
+  "version": "1.2.6",
   "description": "fml-consolelog is a formatted multi-line and ANSI colors supportted text output function module.",
   "type": "module",
     "main": "./dist/cjs/index.cjs",
@@ -28,7 +28,7 @@
         "clean": "rm -rf dist",
     "test": "vitest run",
     "test:watch": "vitest",
-    "lint": "eslint . --ext .ts",
+    "lint": "eslint .",
     "start": "tsx src/examples/demo.ts",
     "start-cjs": "node src/examples/demo.cjs",
     "prepublishOnly": "npm run build"
@@ -51,11 +51,13 @@
     "string-width": "^4.1.0"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@types/node": "^24.0.10",
-    "@typescript-eslint/eslint-plugin": "^8.36.0",
-    "@typescript-eslint/parser": "^8.36.0",
-    "eslint": "^8.57.0",
-    "eslint-config-prettier": "^10.1.5",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.0",
     "prettier": "^3.6.2",
     "tsx": "^4.20.3",
     "typescript": "^5.8.3",
